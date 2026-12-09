@@ -28,18 +28,21 @@ def get_priority(text):
     else:
         return "🟢 Baja"
 
-st.title("Grosbin Jafeth Palma - Enrutador Inteligente")
+st.title("Grosbin Jafeth Palma- Enrutador Inteligente")
 st.markdown("Ingresa un ticket de soporte y la IA te dirá a qué departamento debe ir y su prioridad.")
 
 ticket_input = st.text_area(
     "Escribe el ticket aquí:",
     height=150,
-    placeholder="Ingresa Ticket"
+    placeholder="Ej: Mi cuenta está bloqueada y no puedo acceder..."
 )
 
 if st.button("Clasificar Ticket"):
     if ticket_input:
-        prediction = model.predict(np.array([ticket_input]))
+       
+        input_tensor = tf.constant([ticket_input], dtype=tf.string)
+        
+        prediction = model.predict(input_tensor)
         predicted_class_index = int(np.argmax(prediction))
         predicted_department = class_names[predicted_class_index]
         confidence = float(np.max(prediction) * 100)
