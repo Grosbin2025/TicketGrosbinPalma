@@ -34,11 +34,11 @@ def get_priority(text):
         return "🟢 Baja"
 
 
-st.title(" HelpDesk AI - Enrutador Inteligente")
+st.title(" Examen 3 parcial-Grosbn Jafeth Palma - Enrutador Inteligente")
 st.markdown("Ingresa un ticket de soporte y la IA te dirá a qué departamento debe ir y su prioridad.")
 
 
-ticket_input = st.text_area("Escribe el ticket aquí:", height=150, placeholder="Ej: Mi cuenta está bloqueada y no puedo acceder...")
+ticket_input = st.text_area("Escribe el ticket aquí:", height=150")
 
 if st.button("Clasificar Ticket"):
     if ticket_input:
