@@ -34,7 +34,7 @@ st.markdown("Ingresa un ticket de soporte y la IA te dirá a qué departamento d
 ticket_input = st.text_area(
     "Escribe el ticket aquí:",
     height=150,
-    placeholder="Ej: Mi cuenta está bloqueada y no puedo acceder..."
+    placeholder="Ingresa Ticket"
 )
 
 if st.button("Clasificar Ticket"):
