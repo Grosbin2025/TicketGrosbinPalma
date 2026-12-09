@@ -38,7 +38,7 @@ st.title(" Examen 3 parcial-Grosbn Jafeth Palma - Enrutador Inteligente")
 st.markdown("Ingresa un ticket de soporte y la IA te dirá a qué departamento debe ir y su prioridad.")
 
 
-ticket_input = st.text_area("Escribe el ticket aquí:", height=150")
+ticket_input = st.text_area("Escribe el ticket aquí:", height=150, placeholder="Ingrese Ticket")
 
 if st.button("Clasificar Ticket"):
     if ticket_input:
